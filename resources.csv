@@ -1,0 +1,52 @@
+
+course,resource_type,title,description
+Artificial Intelligence,Notes,Unit 1 Introduction to AI,Foundations of AI state space search and heuristic search strategies.
+Artificial Intelligence,Notes,Unit 2 Knowledge Representation,Propositional logic first order predicate logic and rule-based systems.
+Artificial Intelligence,Notes,Unit 3 Classical Search & Planning,Informed search techniques A* search adversarial search and game playing.
+Artificial Intelligence,Notes,Unit 4 Learning & Expert Systems,Introduction to neural networks and architecture of expert systems.
+Artificial Intelligence,Previous Year Papers,AI End-Sem Papers 2025,Collection of previous year final examination question papers.
+Computer Organisation and Architecture,Notes,Unit 1 Functional Blocks & RTL,Register transfer language bus architecture and arithmetic micro-operations.
+Computer Organisation and Architecture,Notes,Unit 2 Central Processing Unit,Instruction formats addressing modes and RISC vs CISC architectures.
+Computer Organisation and Architecture,Notes,Unit 3 Memory Organization,Memory hierarchy cache memory mapping techniques and virtual memory.
+Computer Organisation and Architecture,Notes,Unit 4 I/O Organization,Peripheral devices asynchronous data transfer and Direct Memory Access DMA.
+Computer Organisation and Architecture,Previous Year Papers,COA Mid-Sem Papers 2025,Mid-semester examination question paper sets with solutions.
+Database Management System,Notes,Unit 1 Introduction & ER Model,Database system applications view of data and Entity-Relationship models.
+Database Management System,Notes,Unit 2 Relational Model & SQL,Relational algebra tuple relational calculus and core DDL DML SQL queries.
+Database Management System,Notes,Unit 3 Database Design & Normalization,Functional dependencies 1NF 2NF 3NF and Boyce-Codd Normal Form BCNF.
+Database Management System,Notes,Unit 4 Transaction & Concurrency,Transaction concepts ACID properties serializability and lock-based protocols.
+Database Management System,Previous Year Papers,DBMS End-Sem Papers 2024,Final semester university question papers covering all units.
+Design and Analysis of Algorithms,Notes,Unit 1 Introduction & Divide and Conquer,Asymptotic notations analysis of algorithms binary search and merge sort.
+Design and Analysis of Algorithms,Notes,Unit 2 Greedy Method & Dynamic Programming,Knapsack problem Huffman coding matrix chain multiplication and 0/1 knapsack.
+Design and Analysis of Algorithms,Notes,Unit 3 Backtracking & Branch and Bound,N-queens problem graph coloring traveling salesperson problem frameworks.
+Design and Analysis of Algorithms,Notes,Unit 4 NP-Hard & NP-Complete,Basic concepts non-deterministic algorithms and NP-complete problem proofs.
+Design and Analysis of Algorithms,Previous Year Papers,DAA Solved Papers 2025,Solved repository for previous mid and end semester examinations.
+Digital Logic Design,Notes,Unit 1 Number Systems & Gates,Binary codes Boolean algebra minimization using K-maps and logic gates.
+Digital Logic Design,Notes,Unit 2 Combinational Logic,Design of half full adders subtractors decoders encoders and multiplexers.
+Digital Logic Design,Notes,Unit 3 Sequential Logic Circuits,Flip-flops SR JK D T excitation tables registers and counters design.
+Digital Logic Design,Notes,Unit 4 Asynchronous Sequential Circuits,Analysis procedures reduction of state and flow tables and race conditions.
+Digital Logic Design,Previous Year Papers,DLD Past Papers 2024,Previous year mid-sem and final exam collections.
+Machine Learning,Notes,Unit 1 Introduction & Linear Models,Supervised learning concepts linear regression and gradient descent optimization.
+Machine Learning,Notes,Unit 2 Decision Trees & Ensemble Methods,Information gain entropy random forest classifiers and boosting principles.
+Machine Learning,Notes,Unit 3 Support Vector Machines & Clustering,Maximum margin hyperplanes kernel trick K-means clustering and hierarchical grouping.
+Machine Learning,Notes,Unit 4 Neural Networks & Deep Learning,Perceptrons backpropagation algorithm and deep multi-layer neural networks.
+Machine Learning,Previous Year Papers,ML Model Question Papers,Sample sets and past exam papers for Machine Learning analytics.
+OOPs through Java,Notes,Unit 1 Java Basics & OOP Concepts,Classes objects data types inheritance polymorphism and encapsulation loops.
+OOPs through Java,Notes,Unit 2 Packages and Interfaces,Defining packages access protection importing packages and interface extensions.
+OOPs through Java,Notes,Unit 3 Exception Handling & Multithreading,Try catch blocks multi-catch statements thread lifecycle and synchronization.
+OOPs through Java,Notes,Unit 4 Files & GUI Development,Byte streams character streams introduction to Abstract Window Toolkit AWT and Swings.
+OOPs through Java,Previous Year Papers,Java Lab & Theory Papers,Past laboratory assessment tasks and written final examination papers.
+Operating Systems,Notes,Unit 1 OS Introduction & Structures,System calls operating system operations processes and process scheduling.
+Operating Systems,Notes,Unit 2 Process Synchronization & Deadlocks,Critical-section problem semaphores dining philosophers and deadlock avoidance.
+Operating Systems,Notes,Unit 3 Memory Management,Logical vs physical address space swapping paging segmentation and page replacement.
+Operating Systems,Notes,Unit 4 File & Storage Systems,File concept access methods directory structures and disk scheduling algorithms.
+Operating Systems,Previous Year Papers,OS Final Papers 2024,Comprehensive past final exam paper compilations.
+Probability and Statistics using Python,Notes,Unit 1 Descriptive Statistics,Measures of central tendency dispersion variance covariance implementation in Python.
+Probability and Statistics using Python,Notes,Unit 2 Probability Distributions,Discrete and continuous variables binomial Poisson and normal distributions via SciPy.
+Probability and Statistics using Python,Notes,Unit 3 Hypothesis Testing,Null hypothesis large sample tests t-test z-test and chi-square testing methods.
+Probability and Statistics using Python,Notes,Unit 4 Regression & Correlation,Linear correlation coefficient rank correlation and multiple regression modeling.
+Probability and Statistics using Python,Previous Year Papers,P&S Exam Papers with Code,Past question banks focusing on mathematical derivations and scripts.
+Problem Solving using Python,Notes,Unit 1 Introduction to Programming,Algorithms flowcharts Python variables expressions and basic control statements.
+Problem Solving using Python,Notes,Unit 2 Functions and Strings,Defining functions arguments variable scope string manipulation methods.
+Problem Solving using Python,Notes,Unit 3 Lists Tuples and Dictionaries,Sequence operations list comprehensions dictionary mapping and tuple immutability.
+Problem Solving using Python,Notes,Unit 4 File Handling & Modules,Reading writing files exception handling and importing custom modules.
+Problem Solving using Python,Previous Year Papers,Python Basics Lab Papers,Introductory programming model examination sheets and solutions.
